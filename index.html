@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Техническая поддержка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Верхняя панель -->
+    <header class="header">
+        <div class="header-left">
+            <div class="header-icon">
+                <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+            </div>
+            <div>
+                <h1>Техническая поддержка</h1>
+                <p>Регистрация и отслеживание заявок на обслуживание вычислительной техники</p>
+            </div>
+        </div>
+        <div class="header-right">
+            <svg class="clock-icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+            <span class="schedule-text">Служба поддержки<br>Пн-Пт: 8:00 - 17:00</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Левая колонка: Форма -->
+        <section class="form-section">
+            <div class="section-title">
+                <span class="icon-circle">+</span>
+                <h2>Регистрация заявки</h2>
+            </div>
+            <p class="subtitle">Заполните форму, чтобы создать заявку на техническую поддержку.</p>
+            
+            <form id="supportForm" novalidate>
+                <div class="form-group">
+                    <label for="fullName">
+                        <svg class="label-icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                        ФИО пользователя *
+                    </label>
+                    <input type="text" id="fullName" placeholder="Иванов Иван Иванович">
+                </div>
+
+                <div class="form-group">
+                    <label for="room">
+                        <svg class="label-icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                        Кабинет *
+                    </label>
+                    <input type="text" id="room" placeholder="Например: 205">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">
+                        <svg class="label-icon" viewBox="0 0 20 20"><path d="M0 3v14h20V3H0zm18 2v.2l-8 4.8-8-4.8V5h16zm-16 10V7.4l8 4.8 8-4.8V15H2z"/></svg>
+                        Email *
+                    </label>
+                    <input type="email" id="email" placeholder="user@example.com">
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="category">
+                            <svg class="label-icon" viewBox="0 0 24 24"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg>
+                            Категория проблемы *
+                        </label>
+                        <select id="category">
+                            <option value="">Выберите категорию</option>
+                            <option value="Проблема с сетью">Проблема с сетью</option>
+                            <option value="Принтер">Принтер</option>
+                            <option value="Медленная работа ПК">Медленная работа ПК</option>
+                            <option value="Программное обеспечение">Программное обеспечение</option>
+                            <option value="Не включается компьютер">Не включается компьютер</option>
+                            <option value="Другое">Другое</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priority">
+                            <svg class="label-icon" viewBox="0 0 24 24"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+                            Приоритет *
+                        </label>
+                        <select id="priority">
+                            <option value="">Выберите приоритет</option>
+                            <option value="Низкий">Низкий</option>
+                            <option value="Средний">Средний</option>
+                            <option value="Высокий">Высокий</option>
+                            <option value="Критический">Критический</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">
+                        <svg class="label-icon" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+                        Описание проблемы *
+                    </label>
+                    <textarea id="description" rows="5" placeholder="Подробно опишите проблему..."></textarea>
+                    <div class="char-count">0 / 500</div>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <svg class="btn-icon" viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                    Создать заявку
+                </button>
+            </form>
+        </section>
+
+        <!-- Правая колонка: Таблица -->
+        <section class="tickets-section">
+            <div class="tickets-top-bar">
+                <div class="section-title">
+                    <span class="icon-list">
+                        <svg viewBox="0 0 24 24"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg>
+                    </span>
+                    <h2>Зарегистрированные заявки</h2>
+                </div>
+                
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Поиск по ФИО, категории, описанию...">
+                    <button id="searchBtn" class="btn-search">Найти</button>
+                </div>
+            </div>
+
+            <!-- Блок фильтра строго под заголовком как на фото -->
+            <div class="filter-container">
+                <div class="filter-bar">
+                    <label for="filterSelect">
+                        <svg class="label-icon" viewBox="0 0 24 24"><path d="M10 18h4v-2h-4v2zM3 6v2h18V6H3zm3 7h12v-2H6v2z"/></svg>
+                        Фильтр:
+                    </label>
+                    <select id="filterSelect">
+                        <option value="Все">Все</option>
+                        <option value="Новая">Новые</option>
+                        <option value="Выполнено">Выполненные</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Таблица вывода данных -->
+            <div class="table-responsive">
+                <table class="tickets-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 5%">№</th>
+                            <th style="width: 25%">Пользователь</th>
+                            <th style="width: 20%">Категория</th>
+                            <th style="width: 12%">Приоритет</th>
+                            <th style="width: 10%">Статус</th>
+                            <th style="width: 15%">Дата создания</th>
+                            <th style="width: 13%">Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ticketsTableBody">
+                        <!-- Строки создаются динамически через JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал из макета -->
+    <footer class="footer">
+        Техническая поддержка • Ваш комфорт — наша работа
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
